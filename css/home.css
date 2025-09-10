@@ -1,0 +1,26 @@
+body{
+    background-image: url(../image/sky.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    font-family: "Inter", sans-serif;
+}
+h1{
+    font-family: "Dancing Script", cursive;
+    font-size: 150px;
+}
+.row{
+    background: rgba(0, 0, 0, 0.5);
+    
+}
+.btn{
+color: white;
+background-color: plum;
+font-weight: bold;
+
+}
+.btn:hover{
+    border-color:plum ;
+    color: plum;
+}
