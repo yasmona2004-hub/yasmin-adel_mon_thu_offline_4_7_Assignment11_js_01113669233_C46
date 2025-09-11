@@ -31,7 +31,7 @@ var currentuser=JSON.parse(localStorage.getItem('currentuser'));
 var homePage=window.location.pathname.includes('home.html');
 if(homePage){
 if(!currentuser ){
-     window.location.href = 'login.html';
+     window.location.href = 'index.html';
 }else{
 document.getElementById('username').innerHTML=currentuser.name;
 }
@@ -65,7 +65,7 @@ userList.push(user)
 localStorage.setItem('user',JSON.stringify(userList))
 
 clearInput()
-window.location.href='login.html'
+window.location.href='index.html'
 
 }else{
      document.getElementById('alert').classList.remove('d-none')
@@ -101,6 +101,6 @@ function validateForm(element){
 
 if(Logout){
     Logout.addEventListener('click',function(){
-        window.location.href='login.html'
+        window.location.href='index.html'
     })
 }
